@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: //add database url
+    username: //add database username
+    password: //add database password
